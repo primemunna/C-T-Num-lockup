@@ -1,0 +1,7 @@
+/vendor/
+/storage/*.json
+/storage/rate_limits.json
+composer.lock
+.env
+.DS_Store
+*.log
