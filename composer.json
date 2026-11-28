@@ -1,0 +1,19 @@
+{
+    "name": "api/phone-info-api",
+    "description": "Production Phone Information REST API using libphonenumber-for-php",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "giggsey/libphonenumber-for-php": "^8.13"
+    },
+    "autoload": {
+        "psr-4": {
+            "PhoneApi\\": "includes/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
