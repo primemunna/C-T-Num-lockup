@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: phone-info-api
+    runtime: docker
+    plan: starter
+    region: oregon
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_KEY_REQUIRED
+        value: "true"
+      - key: API_KEYS
+        generateValue: true
+      - key: RATE_LIMIT_REQUESTS
+        value: "60"
+      - key: RATE_LIMIT_WINDOW
+        value: "60"
+      - key: ALLOWED_CORS_ORIGIN
+        value: "*"
